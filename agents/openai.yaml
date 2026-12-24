@@ -1,0 +1,4 @@
+interface:
+  display_name: "课程复习助教"
+  short_description: "根据教师课件分模块讲解、答疑、生成试卷和详解并持续保存学习进度"
+  default_prompt: "请使用 $course-review 根据老师的复习材料建立课程地图，开始第一模块。"
